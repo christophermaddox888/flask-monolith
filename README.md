@@ -1,4 +1,4 @@
-# UdaCredit Union App
+# Flask Monolith App
 
 ## Overview
 
